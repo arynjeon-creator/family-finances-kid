@@ -1,6 +1,6 @@
 /* 우리집 주식관리 — 오프라인에서도 앱 화면이 열리게 하는 파일
    앱을 고쳐서 다시 올릴 때는 아래 VERSION 숫자를 하나 올려 주세요. */
-const VERSION = 'stock-app-v1';
+const VERSION = 'stock-app-kid-v1';
 const FILES = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', (e) => {
