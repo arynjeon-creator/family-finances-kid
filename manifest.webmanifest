@@ -1,6 +1,6 @@
 {
-  "name": "우리집 주식관리",
-  "short_name": "주식관리",
+  "name": "아이 주식관리",
+  "short_name": "아이주식",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
